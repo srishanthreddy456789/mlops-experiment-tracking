@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/494047111641523698/9feb4bc4a0fe4b26885e91b60af8266b/artifacts
+end_time: 1771499606497
+entry_point_name: ''
+experiment_id: '494047111641523698'
+lifecycle_stage: active
+run_id: 9feb4bc4a0fe4b26885e91b60af8266b
+run_name: languid-boar-390
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1771499595779
+status: 3
+tags: []
+user_id: reddy
